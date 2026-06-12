@@ -29,14 +29,14 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
   
     <div class="navbar">
       <div class="container nav-container-logado">
-        <a href="../home/logado.html" class="logo-link">
-          <img src="../assets/Logo Principal.png" alt="Logo PetBuddy" class="logo">
+        <a href="logado.html" class="logo-link">
+          <img src="assets/Logo Principal.png" alt="Logo PetBuddy" class="logo">
         </a>
         <nav class="menu">
-          <a href="../home/logado.html">Início</a>
+          <a href="logado.html">Início</a>
           <a href="#">Promoções</a>
-          <a href="../petmed/../petmed/petmed.html">PetMed</a>
-          <a href="../petlar/homepet.html">PetLar</a>
+          <a href="petmed.html">PetMed</a>
+          <a href="homepet.html">PetLar</a>
           <a href="#">Contato</a>
         </nav>
         <div class="user-actions">
@@ -124,7 +124,7 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
     </div>
   </main>
 
-  <script src="../cart.js"></script>
+  <script src="script.js"></script>
   <script>
       function mascaraNumero(input) {
           input.value = input.value.replace(/\D/g, '');
@@ -188,7 +188,7 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
           
           alert('Compra finalizada com sucesso! 🎉 Obrigado por comprar na PetBuddy!');
           localStorage.removeItem('petbuddy_cart');
-          window.location.href = '../home/logado.html';
+          window.location.href = 'logado.html';
       }
       
       // Atualizar totais com base no carrinho

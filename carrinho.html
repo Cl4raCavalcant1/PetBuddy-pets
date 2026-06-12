@@ -29,15 +29,15 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
   
     <div class="navbar">
       <div class="container nav-container-logado">
-        <a href="../home/logado.html" class="logo-link">
-          <img src="../assets/Logo Principal.png" alt="Logo PetBuddy" class="logo">
+        <a href="logado.html" class="logo-link">
+          <img src="assets/Logo Principal.png" alt="Logo PetBuddy" class="logo">
         </a>
   
         <nav class="menu">
-          <a href="../home/logado.html">Início</a>
+          <a href="logado.html">Início</a>
           <a href="#">Promoções</a>
-          <a href="../petmed/../petmed/petmed.html">PetMed</a>
-          <a href="../petlar/homepet.html">PetLar</a>
+          <a href="petmed.html">PetMed</a>
+          <a href="homepet.html">PetLar</a>
           <a href="#">Contato</a>
         </nav>
   
@@ -58,7 +58,7 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
   </header>
 
   <main class="container">
-    <a href="../home/logado.html" class="back-link">
+    <a href="logado.html" class="back-link">
         <span>❮</span> Continue Comprando
     </a>
 
@@ -129,7 +129,7 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
     </div>
   </main>
 
-  <script src="../cart.js"></script>
+  <script src="script.js"></script>
   <script>
       let descontoAtivo = 0;
       
@@ -148,7 +148,7 @@ body{background:var(--bg)!important;color:var(--text)!important;transition:.3s}
               } else {
                   container.innerHTML = cart.map((item, index) => `
                       <div class="product-item" data-id="${item.id || index}">
-                          <img src="../assets/produto-placeholder.png" alt="Produto" style="width: 80px; height: 80px; object-fit: cover; border-radius: 12px; background: #f0f0f0;">
+                          <img src="assets/produto-placeholder.png" alt="Produto" style="width: 80px; height: 80px; object-fit: cover; border-radius: 12px; background: #f0f0f0;">
                           <div class="product-details">
                               <h3>${item.nome}</h3>
                           </div>
